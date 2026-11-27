@@ -1,14 +1,15 @@
-const CACHE_NAME = 'infinit-visitas-pwa-v2';
+const CACHE_NAME = 'infinit-visitas-pwa-v3';
 const APP_SHELL = [
   './',
   './index.html',
-  './styles.css?v=pwa-1',
+  './styles.css?v=pwa-2',
   './app.js?v=pwa-2',
   './supabase-config.js',
   './manifest.webmanifest',
   './favicon.svg?v=4',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './logo-infinit.svg'
 ];
 const SUPABASE_LIBRARY = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
 
